@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Dosage Assistant | AI Engineering Portfolio</title>
+    <style>
+        :root {
+            --primary-blue: #2c3e50;
+            --secondary-blue: #3498db;
+            --accent-green: #27ae60;
+            --text-dark: #333;
+            --light-bg: #f4f7f6;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -30px auto 40px;
+            padding: 0 20px;
+        }
+
+        /* Phase Badges */
+        .badge-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            background-color: #e67e22;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            box-shadow: var(--shadow);
+        }
+
+        /* Card Styling */
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+            border-top: 5px solid var(--secondary-blue);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: var(--primary-blue);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* AI Engineering Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .info-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-green);
+        }
+
+        .info-item h4 {
+            margin: 0 0 10px 0;
+            color: var(--accent-green);
+        }
+
+        /* List styling */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Smart Dosage Assistant</h1>
+        <p>Grade 10 Advanced | AI Engineering Project Portfolio</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="badge-container">
+            <span class="badge">Current Status: Phase 2 (Development)</span>
+        </div>
+
+        <section class="card">
+            <h2>The Role of AI Engineering</h2>
+            <p>AI Engineering is the systematic application of engineering principles to the design, development, and deployment of artificial intelligence systems.</p>
+            <div class="info-grid">
+                <div class="info-item">
+                    <h4>Technical Logic</h4>
+                    <p>Using algorithms to detect completed medication submission records and automate reminders.</p>
+                </div>
+                <div class="info-item">
+                    <h4>Ethics & Privacy</h4>
+                    <p>Ensuring the <strong>Privacy of user data</strong> is the top priority in the system architecture.</p>
+                </div>
+                <div class="info-item">
+                    <h4>User Personalization</h4>
+                    <p>Implementing <strong>Personalized Messaging</strong> to improve user engagement and adherence.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" style="border-top-color: var(--accent-green);">
+            <h2>Project Stages & Development</h2>
+            
+            <h3>Stage 4: Possible Solutions</h3>
+            <p>We explored multiple avenues for the Smart Dosage Assistant:</p>
+            <ul>
+                <li><strong>Mobile Reminders:</strong> Automated notifications based on schedule.</li>
+                <li><strong>Visual Detection:</strong> Using AI to verify medication through the camera.</li>
+                <li><strong>Analytical Tracking:</strong> Monitoring submission patterns to identify risks.</li>
+            </ul>
+
+            <h3>Stage 5: Final Solution</h3>
+            <p>The chosen path focuses on a secure, cloud-based reminder system that provides students and patients with <strong>access to submission records</strong>, helping them stay on track with their health requirements.</p>
+
+            <h3>Stage 6: Implementation Plan</h3>
+            <p>Our implementation involves a full-stack approach:</p>
+            <ul>
+                <li><strong>Frontend:</strong> Responsive web interface built with HTML and CSS.</li>
+                <li><strong>Logic:</strong> AI-driven notification engine for homework and dosage deadlines.</li>
+                <li><strong>Security:</strong> Encrypted data storage to ensure total privacy.</li>
+            </ul>
+        </section>
+
+        <section class="card" style
